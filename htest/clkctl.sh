@@ -32,7 +32,7 @@ one() {
     echo "$name：这一句没改上" > "$d/run.log"
     return 2
   fi
-  iverilog -g2012 -Wno-timescale -o "$d/tb.vvp" -s tb htest/clkctl/tb.v "$MODEL" "$d/clkctl.v" "$D"/hwsrc/serdes_*.v \
+  iverilog -g2012 -Wno-timescale -o "$d/tb.vvp" -s tb htest/clkctl/tb.v "$MODEL" "$d/clkctl.v" hwsrc/serdes_*.v \
     > "$d/build.log" 2>&1 || { tail -n 5 "$d/build.log"; return 3; }
   vvp -n "$d/tb.vvp" > "$d/run.log" 2>&1 || true
   grep -q '^PASS tb_clk$' "$d/run.log"
