@@ -1,6 +1,6 @@
 name: to2610-soc
 version: 0.1.0
-spec: '0.1'
+spec: '0.3'
 kind: ip
 lang: verilog
 identity:
@@ -26,7 +26,7 @@ deps:
   hwcore: ^0.1
   amba: ^0.1
   uart: ^0.1
-  gpio: ^0.1
+  gpio: ^0.2
   timer: ^0.1
   wdt: ^0.1
   rtc: ^0.1
@@ -38,9 +38,9 @@ deps:
   ps2: ^0.1
   rng: ^0.1
   emac: ^0.1
-  pwm: ^0.1
+  pwm: ^0.2
   crc: ^0.1
-  serdes: ^0.1
+  serdes: ^0.2
 emit:
 - kind: foreign
   lang: sv
