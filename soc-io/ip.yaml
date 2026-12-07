@@ -1,6 +1,6 @@
 name: soc-io
 version: 0.1.0
-spec: '0.1'
+spec: '0.3'
 identity:
   slug: soc-io
   display_name: Peripheral block of to2610-soc

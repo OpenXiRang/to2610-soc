@@ -156,6 +156,8 @@ module soc_core #(
       .gpio1_pins_gpio_in  (gpio1_in),
       .gpio1_pins_gpio_out (g_out),
       .gpio1_pins_gpio_dir (g_dir),
+      .pwm0_pins_pwm_cap   (1'b0),
+      .pwm0_pins_pwm_fault (1'b0),
       .timer0_pins_capt_in (timer_capt),
       .wdt0_pins_rst_out   (wdt_rst_out),
       .i2c0_pins_scl_pull  (i2c_scl_pull),
