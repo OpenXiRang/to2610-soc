@@ -1,7 +1,7 @@
 O ?= build
 CROSS ?= riscv64-unknown-elf-
 # 启动代码与链接脚本取黑盒仓 hello 的那一份；寄存器的头文件由 chip.sh 让息壤照各 IP 的 regmap.yaml 生成到 $(INC)
-HELLO ?= ../../../gf180mcu-kianv-rv32ima-sv32/htest/hello
+HELLO ?= ../../../kianv-soc/htest/hello
 INC ?= $(O)/inc
 # MPW 形态带以太网：ETH=1
 ETH ?= 0

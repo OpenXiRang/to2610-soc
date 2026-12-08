@@ -3,7 +3,7 @@
 # xio 那一段里管这根脚的那一句要 BAD。脚本里的 expect 都拿掉、只留 done，让程序跑到底，看是哪几句红了。
 # 跑到一半卡住、没到 done 的，整片测试照样是红的：管这根脚的那一句还没报 ok 就算抓到了。
 # 在临时的工作区里做（别的仓软链接过来，本仓拷一份），不动真的仓。
-# 用法：pin-faults.sh <输出目录> <gf180mcu-kianv-rv32ima-sv32 仓> <to2610-kvc 仓>      PINS=名字,名字 只跑表里的这几条
+# 用法：pin-faults.sh <输出目录> <kianv-soc 仓> <to2610-kvc 仓>      PINS=名字,名字 只跑表里的这几条
 set -u
 cd "$(dirname "$0")/.."
 here=$PWD

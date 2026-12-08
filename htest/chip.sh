@@ -9,7 +9,7 @@
 #   rtos、image  to2610-kvc 的 FreeRTOS 冒烟原样在这一颗上跑；它的 Linux 镜像先过 QEMU
 #   linux  同一份镜像在这一颗上从 Flash 起到 shell。仿真要十个小时上下：本机带 SOC_LINUX=1 一口气跑；
 #          不带时把仿真器、镜像与脚本留在 build/linux-run，流水线上由后面几棒（htest/linux-boot.sh）接力跑完
-# 用法：chip.sh <输出目录> <gf180mcu-kianv-rv32ima-sv32 仓> <to2610-kvc 仓>。已经跑过 ran asic 的，把输出目录给 CHIP_ASIC
+# 用法：chip.sh <输出目录> <kianv-soc 仓> <to2610-kvc 仓>。已经跑过 ran asic 的，把输出目录给 CHIP_ASIC
 set -euo pipefail
 cd "$(dirname "$0")/.."
 O=$(realpath -m "$1")
