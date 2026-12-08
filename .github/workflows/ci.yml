@@ -9,7 +9,7 @@ on:
         default: ''
 jobs:
   ip:
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -25,7 +25,7 @@ jobs:
   # 仿真器是整片测试编好交过来的，yosys 与 sv2v 是给每个作业开头都要跑的 setup（拼源码树）用的
   linux-1:
     needs: ip
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -39,7 +39,7 @@ jobs:
       stage: linux-1
   linux-2:
     needs: linux-1
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -54,7 +54,7 @@ jobs:
       stage: linux-2
   linux-3:
     needs: linux-2
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -69,7 +69,7 @@ jobs:
       stage: linux-3
   linux-4:
     needs: linux-3
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -84,7 +84,7 @@ jobs:
       stage: linux-4
   linux-5:
     needs: linux-4
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -99,7 +99,7 @@ jobs:
       stage: linux-5
   linux-6:
     needs: linux-5
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -115,7 +115,7 @@ jobs:
   # 起到 shell 之后的各层从最后一棒交出的断点接着跑，一层一个作业，同时跑
   linux-onchip:
     needs: linux-6
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -129,7 +129,7 @@ jobs:
       stage: linux-onchip
   linux-sdcard:
     needs: linux-6
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -143,7 +143,7 @@ jobs:
       stage: linux-sdcard
   linux-network:
     needs: linux-6
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -157,7 +157,7 @@ jobs:
       stage: linux-network
   linux-netjoin:
     needs: linux-6
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
@@ -172,7 +172,7 @@ jobs:
       stage: linux-netjoin
   linux-netinet:
     needs: linux-6
-    uses: Tape-Out/.github/.github/workflows/ip.yml@main
+    uses: Tape-Out/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
     with:
